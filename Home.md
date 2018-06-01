@@ -46,3 +46,7 @@ To create an object of radix2, For example, use
 
 `a.plot(input_values=True, output_values=True, grid=True)`
 
+
+### Sample Output image looks like:
+
+![figure](https://github.com/ghimiresdp/RADIX-2-FFT/blob/master/Figure_1.png)
