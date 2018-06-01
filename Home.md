@@ -36,9 +36,8 @@ To create an object of radix2, For example, use
 
 `a.run()`
 
-it runs the program and Finds out the FFT of given input.
-
-Other options may include displaying all the results, returning output and displaying the graph.
+###it runs the program and Finds out the FFT of given input.
+###Other options may include displaying all the results, returning output and displaying the graph.
 ### sample codes are as follows:
 
 `a.print_values()`
