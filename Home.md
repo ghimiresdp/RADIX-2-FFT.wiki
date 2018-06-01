@@ -1,0 +1,16 @@
+# Welcome to the RADIX-2-FFT wiki!
+
+You can use N point Radix 2 FFT to find out the Fast Fourier Transform of given inputs.
+
+it is easy to use the library. just copy the script file to your project.
+
+To import the radix class, use
+
+`import fft`
+ 
+To create an object of radix2, For example, use
+For 4-point FFT, you can define x[n] as:
+`a = fft.Radix2(4)` 
+
+Similarly, for 8-point FFT, you can define x[n] as:
+`a = fft.Radix2(8)` 
